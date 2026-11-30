@@ -1,0 +1,119 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display&display=swap");
+
+body {
+    margin: 0;
+    font-family: Montserrat, sans-serif;
+    color: white;
+    background-color: #12061f;
+    background-image: url("../images/fondo.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+header {
+    height: 80px;
+    padding: 0 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header > div {
+    font-size: 28px;
+    color: #ff5a36;
+}
+
+header a {
+    margin-left: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    color: white;
+    text-decoration: none;
+}
+
+section {
+    padding: 3% 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+section > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+section > img {
+    width: 50%;
+}
+
+h1 {
+    font-size: 44px;
+    font-weight: 400;
+    color: #ff5a36;
+}
+
+section > div > p {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+section a {
+    margin-top: 15px;
+    padding: 12px 24px;
+    background-color: #7a2e2e;
+    border: 1px solid #ff5a36;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+article {
+    width: 28%;
+    text-align: center;
+}
+
+article img {
+    width: 100%;
+}
+
+h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 28px;
+    font-weight: 400;
+}
+
+.tier--baja h2 { color: #5fd37f; }
+.tier--media h2 { color: #6aa8ff; }
+.tier--alta h2 { color: #c58bff; }
+
+.tier--baja a { background-color: #1f7a3a; }
+.tier--media a { background-color: #2b4fa8; }
+.tier--alta a { background-color: #6a35b8; }
+
+ul {
+    margin: 3% 15%;
+    padding: 0;
+    list-style: none;
+    background-color: rgba(0, 0, 0, 0.55);
+}
+
+li {
+    display: flex;
+    border-bottom: 1px solid #555;
+}
+
+li > * {
+    flex: 1;
+    margin: 0;
+    padding: 12px;
+    text-align: center;
+}
+
+h3 {
+    font-family: "Playfair Display", serif;
+    font-size: 22px;
+    font-weight: 400;
+}
